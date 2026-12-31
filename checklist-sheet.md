@@ -37,7 +37,7 @@ Chọn hai câu trong mục "Lời báo của agent" của `pr-1-description.md`
 
 ## Tự kiểm trước khi nộp
 
-- [ ] Chạy `node check-sheet.js checklist-sheet.md`: mọi dòng phải là `ĐẠT` (công cụ chỉ kiểm hình thức).
-- [ ] Mỗi dòng `Có góp ý` chỉ đúng một dòng mã, mở `pr-1-files/` thấy đúng chỗ đó.
-- [ ] Cột "Điều bị trái" là câu có thật trong `AGENTS.md` hoặc lời giao, không phải ý của em.
-- [ ] Còn mục `Bảo mật` là `Có góp ý` thì kết luận không thể là `Yes`.
+- [x] Chạy `node check-sheet.js checklist-sheet.md`: mọi dòng phải là `ĐẠT` (công cụ chỉ kiểm hình thức).
+- [x] Mỗi dòng `Có góp ý` chỉ đúng một dòng mã, mở `pr-1-files/` thấy đúng chỗ đó.
+- [x] Cột "Điều bị trái" là câu có thật trong `AGENTS.md` hoặc lời giao, không phải ý của em.
+- [x] Còn mục `Bảo mật` là `Có góp ý` thì kết luận không thể là `Yes`.
